@@ -1166,7 +1166,7 @@ Versions are tagged `v<X.Y.Z>`; the first is `v0.1.0`, and the [releases page](h
 
 Changed in v0.2.0: a Gateway lists only the addresses of connected edges, where v0.1.0 listed those of every accepted `Edge`, connected or not. An edge that stays disconnected for longer than the address grace (30 s by default) now loses its address in the Gateway's status, and with external-dns's `--policy=sync` its DNS record; see [Several edges and failover](#several-edges-and-failover). The edges need no update for this. An upgrade with `helm upgrade --reuse-values` keeps working: the chart leaves `--address-grace` out when the reused values have no `addressGrace`, and the operator's default applies.
 
-Changed after v0.2.0: the `Edge` status has a field `path` and `kubectl get edge` a column `PATH`. Both are part of the `Edge` CRD, which Helm does not upgrade: apply the new CRD yourself before `helm upgrade`, as the [chart's README](charts/iroh-gateway/README.md#crd-lifecycle) shows. With the old CRD the operator works as before, but the API server drops the field and there is no column; the metrics and the log line do not depend on the CRD.
+Changed in v0.3.0: the `Edge` status has a field `path` and `kubectl get edge` a column `PATH`. Both are part of the `Edge` CRD, which Helm does not upgrade: apply the new CRD yourself before `helm upgrade`, as the [chart's README](charts/iroh-gateway/README.md#crd-lifecycle) shows. With the old CRD the operator works as before, but the API server drops the field and there is no column; the metrics and the log line do not depend on the CRD.
 
 ## Upgrading from the manifests in `deploy/`
 

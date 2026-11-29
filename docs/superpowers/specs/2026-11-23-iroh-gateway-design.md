@@ -240,7 +240,7 @@ One setting, with the same value on the operator and on its edges:
   `tunnel_path` per edge, with `tunnel_path_selected_total` counting the
   changes, and in a log line at each change. It follows iroh's path events,
   so a move from the relay to the direct path shows as it happens. The edge
-  reports nothing of its own. (Added after v0.2.0.)
+  reports nothing of its own. (Added in v0.3.0.)
 - What a relay does learn: the home IP (the operator connects to it), the
   edge's IP, and the size and timing of relayed traffic. With `n0`, n0's
   lookup service also sees lookups coming from home. This is the trade the
